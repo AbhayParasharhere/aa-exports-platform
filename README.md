@@ -1,8 +1,8 @@
 # AA Exports operations platform
 
-A web app I built for my family's export business, A&A Exports, a manufacturer of fashion accessories. Shipments, government refund claims, invoices and bank statements used to live in spreadsheets, WhatsApp threads and emails from the customs agent. This puts them in one database, adds AI agents that read it and suggest what to do next, and makes sure those agents can't change anything without a person saying yes.
+A web app I built for an export business, A&A Exports, a manufacturer of fashion accessories. Shipments, government refund claims, invoices and bank statements used to live in spreadsheets, WhatsApp threads and emails from the customs agent. This puts them in one database, adds AI agents that read it and suggest what to do next, and makes sure those agents can't change anything without a person saying yes.
 
-I was the only engineer: 38 features and 28 SQL migrations since June 2026. The source stays private because it holds a real business's data model and deployment settings. This repo has the screenshots, the architecture and the reasoning. I'm glad to walk through the code on a call.
+I am the lead engineer. I design the system, AI coding agents draft code, and I review and test every change before merge. The platform has 38 features and 28 SQL migrations since June 2026. The source stays private because it holds a real business's data model and deployment settings. This repo has the screenshots, the architecture and the reasoning. I'm glad to walk through the code on a call.
 
 Built with Next.js 15, TypeScript, Supabase (Postgres 17), Tailwind v4 and shadcn/ui, deployed on Vercel.
 
